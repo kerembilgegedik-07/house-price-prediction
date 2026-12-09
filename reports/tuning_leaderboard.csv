@@ -1,0 +1,3 @@
+Model,Target_Transform,CV_RMSE,CV_RMSE_STD,CV_MAE,CV_R2,Train_RMSE,Best_Parameters,Generalization_Gap
+XGBoost,Raw,25706.94609375,5076.4750278240945,14645.807421875,0.8863755583763122,5754.32119140625,{},19952.62490234375
+Gradient Boosting,Raw,25778.664765236557,5641.078995984313,15072.070062574629,0.8842928879859289,12108.46465324162,"{'learning_rate': 0.03, 'max_depth': 4, 'max_features': 0.6, 'min_samples_leaf': 2, 'min_samples_split': 10, 'n_estimators': 200, 'subsample': 0.7}",13670.200111994936
