@@ -1,0 +1,8 @@
+{
+    "House_Id": 843,
+    "Actual_Price": 174900.0,
+    "Predicted_Price": 167543.671875,
+    "Base_Value": 181342.109375,
+    "Total_SHAP_Contribution": -13798.440144732594,
+    "Absolute_Error": 7356.328125
+}
